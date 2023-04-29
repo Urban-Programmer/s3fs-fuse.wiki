@@ -12,3 +12,9 @@ This video shows how to do it w/o the GitHub repo
 
 It's a superspace file system framework, which uses the kernel module (fuse.ko), and library (lib fuse), and mount (fuse mount).
 Its purpose is to allow secure, non-privileged mounts. 
+
+## What is RC4?
+
+
+## How do I convert chars into ASCII?
+We can convert char into ASCII by converting char to int
