@@ -14,12 +14,16 @@ It's a superspace file system framework, which uses the kernel module (fuse.ko),
 Its purpose is to allow secure, non-privileged mounts. 
 
 ## What is RC4?
+Is a key-scheduling encryption based method
 
-##How do I mount in debug mode?
+## How do I mount in debug mode?
+s3fs os-proj ~/OperatingSystems/Github-Fuse/mount -o dbglevel=info -f -o curldbg
 
-##What files do I need edit to download it encrypted
+## What files do I need edit to upload it encrypted
+s3fs_write
 
-##What files do I need edit to download it decrypted
+## What files do I need edit to download it encrypted
+s3fs_read
 
 ## How do I convert chars into ASCII?
 We can convert char into ASCII by converting char to int
