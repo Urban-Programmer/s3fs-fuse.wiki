@@ -15,6 +15,11 @@ Its purpose is to allow secure, non-privileged mounts.
 
 ## What is RC4?
 
+##How do I mount in debug mode?
+
+##What files do I need edit to download it encrypted
+
+##What files do I need edit to download it decrypted
 
 ## How do I convert chars into ASCII?
 We can convert char into ASCII by converting char to int
